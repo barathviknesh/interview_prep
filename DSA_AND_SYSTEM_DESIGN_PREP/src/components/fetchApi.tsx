@@ -24,41 +24,41 @@ export const FetchAPI = () => {
     };
 
     // promsie allSettled
-    Promise.allSettled([
-        getData("https://jsonplaceholder.typicode.com/posts/1"),
-        getData("https://jsonplaceholder.typicode.com/posts/2"),
-        getData("https://jsonplaceholder.typicode.com/posts/3")
-    ]).then((e) => console.log(e, "Promise all success"))
-        .catch((e) => console.log(e, "promise all error"))
+    // Promise.allSettled([
+    //     getData("https://jsonplaceholder.typicode.com/posts/1"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/2"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/3")
+    // ]).then((e) => console.log(e, "Promise all success"))
+    //     .catch((e) => console.log(e, "promise all error"))
 
     // promise Race
-    Promise.race([
-        getData("https://jsonplaceholder.typicode.com/posts/1"),
-        getData("https://jsonplaceholder.typicode.com/posts/2"),
-        getData("https://jsonplaceholder.typicode.com/posts/3")
-    ]).then((e) => console.log(e, "Promise race success"))
-        .catch((e) => console.log(e, "promise all error"))
+    // Promise.race([
+    //     getData("https://jsonplaceholder.typicode.com/posts/1"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/2"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/3")
+    // ]).then((e) => console.log(e, "Promise race success"))
+    //     .catch((e) => console.log(e, "promise all error"))
 
     // promise Race
-    Promise.all([
-        getData("https://jsonplaceholder.typicode.com/posts/1"),
-        getData("https://jsonplaceholder.typicode.com/posts/2"),
-        getData("https://jsonplaceholder.typicode.com/posts/3")
-    ]).then((e) => console.log(e, "Promise all"))
-        .catch((e) => console.log(e, "promise all"))
+    // Promise.all([
+    //     getData("https://jsonplaceholder.typicode.com/posts/1"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/2"),
+    //     getData("https://jsonplaceholder.typicode.com/posts/3")
+    // ]).then((e) => console.log(e, "Promise all"))
+    //     .catch((e) => console.log(e, "promise all"))
 
 
     function* gen() {
 
-        yield fetch("https://jsonplaceholder.typicode.com/users")
-            .then((res) => res.json())
-            .then((data) => setData(data))
-        yield fetch("https://jsonplaceholder.typicode.com/users")
-            .then((res) => res.json())
-            .then((data) => setData(data))
-        yield fetch("https://jsonplaceholder.typicode.com/users")
-            .then((res) => res.json())
-            .then((data) => setData(data))
+        // yield fetch("https://jsonplaceholder.typicode.com/users")
+        //     .then((res) => res.json())
+        //     .then((data) => setData(data))
+        // yield fetch("https://jsonplaceholder.typicode.com/users")
+        //     .then((res) => res.json())
+        //     .then((data) => setData(data))
+        // yield fetch("https://jsonplaceholder.typicode.com/users")
+        //     .then((res) => res.json())
+        //     .then((data) => setData(data))
     };
 
     const generator = gen();

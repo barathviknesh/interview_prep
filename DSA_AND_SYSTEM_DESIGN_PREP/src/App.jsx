@@ -7,6 +7,11 @@ import { TodoCmp } from './components/todo';
 import { EventDeligationCmp } from './components/eventDeligation';
 import { HocCmp } from './components/hoc';
 import { ContentCmp } from './components/content';
+import { UseRefHook } from './hooks/useRefHook';
+import { UseStateHook } from './hooks/useStateHook';
+import { UseEffectHook } from './hooks/useEffectHook';
+import { UseMemoHook } from './hooks/useMemoHook';
+
 
 function App() {
 
@@ -20,6 +25,10 @@ function App() {
       <TodoCmp />
       <EventDeligationCmp />
       <EnhancedContent />
+      <UseRefHook />
+      <UseStateHook />
+      <UseEffectHook />
+      <UseMemoHook/>
     </>
   )
 }
